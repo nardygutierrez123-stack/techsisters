@@ -1022,6 +1022,28 @@ tr:nth-child(even) {
         padding: 20px;
     }
 }
+.course-card details summary {
+    display: inline-block;
+    background-color: #6E4B91;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.course-card details summary:hover {
+    background-color: #523276;
+}
+
+.course-card details summary:focus-visible {
+    outline: 3px solid #392653;
+    outline-offset: 4px;
+}
+
+.course-card details p {
+    margin-top: 20px;
+    line-height: 1.6;
+}
 
 
 
