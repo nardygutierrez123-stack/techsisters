@@ -1051,6 +1051,45 @@ tr:nth-child(even) {
     margin: 20px auto;
     text-align: left;
 }
+/* Links in der Fußzeile */
+
+footer a {
+    color: #E8DDF0;
+    text-decoration: underline;
+    margin: 0 8px;
+}
+
+footer a:visited {
+    color: #E8DDF0;
+}
+
+footer a:hover {
+    color: #FFFFFF;
+}
+
+footer a:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 4px;
+}
+.membership-button {
+    display: block;
+    background-color: #6E4B91;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+}
+
+.membership-button:hover {
+    background-color: #523276;
+}
+
+.membership-button:focus-visible {
+    outline: 3px solid #392653;
+    outline-offset: 4px;
+}
 
 
 
