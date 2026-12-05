@@ -1044,6 +1044,13 @@ tr:nth-child(even) {
     margin-top: 20px;
     line-height: 1.6;
 }
+.privacy-page p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 900px;
+    margin: 20px auto;
+    text-align: left;
+}
 
 
 
