@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | TechSisters</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Zum Hauptinhalt springen
+    </a>
+
+    <header>
+        <h1>TechSisters</h1>
+    </header>
+
+    <nav aria-label="Hauptnavigation">
+        <a href="index.html">Startseite</a>
+        <a href="about.html">Über uns</a>
+        <a href="courses.html">IT-Akademie</a>
+        <a href="mentoring.html">Mentoring</a>
+        <a href="community.html">Gemeinschaft</a>
+        <a href="shop.html">Software-Shop</a>
+        <a href="contact.html" aria-current="page">Kontakt</a>
+    </nav>
+
+    <main id="main-content">
+
+        <section class="academy-hero">
+            <h2>Kontaktiere uns</h2>
+            <p>
+                Hast du Fragen zu unseren Kursen, Mitgliedschaften
+                oder unserer Plattform? Wir helfen dir gerne weiter!
+            </p>
+        </section>
+
+        <section class="about">
+
+            <h2>Unsere Kontaktdaten</h2>
+
+            <p>
+                <strong>TechSisters GmbH</strong><br>
+                Technologieplatz 12 (fiktive Anschrift)<br>
+                1040 Wien, Österreich
+            </p>
+
+            <p>
+                <strong>E-Mail:</strong>
+                kontakt@techsisters.at
+            </p>
+
+            <p>
+                <strong>Geschäftszeiten:</strong><br>
+                Montag bis Freitag: 09:00–17:00 Uhr
+            </p>
+
+            <h2>Kontaktformular</h2>
+
+            <p>
+                Schreibe uns eine Nachricht über unser Kontaktformular.
+                Wir freuen uns auf deine Anfrage.
+            </p>
+
+            <form id="contact-form" method="post">
+
+                <p>
+                    <label for="name">Name (Pflichtfeld)</label><br>
+                    <input type="text" id="name"
+                           name="name" autocomplete="name" required>
+                </p>
+
+                <p>
+                    <label for="email">E-Mail-Adresse (Pflichtfeld)</label><br>
+                    <input type="email" id="email"
+                           name="email" autocomplete="email" required>
+                </p>
+
+                <p>
+                    <label for="message">Nachricht (Pflichtfeld)</label><br>
+                    <textarea id="message" name="message"
+                              rows="6" required></textarea>
+                </p>
+
+                <p>
+                    Informationen zur Verarbeitung personenbezogener
+                    Daten findest du in unserer
+                    <a href="privacy.html">Datenschutzerklärung</a>.
+                </p>
+
+                <p>
+                    Hinweis: Diese Website ist ein Prototyp.
+                    Bitte verwende ausschließlich Testdaten.
+                    Es werden keine Nachrichten versendet.
+                </p>
+
+                <button type="submit" class="button"
+                        id="contact-submit" disabled>
+                    Nachricht senden (Demo)
+                </button>
+
+                <p id="contact-status" role="status"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TechSisters GmbH</p>
+
+        <a href="accessibility.html">Barrierefreiheit</a>
+        <a href="credits.html">Bildnachweise</a>
+        <a href="license.html">Lizenzbedingungen</a>
+        <a href="privacy.html">Datenschutzerklärung</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="contact.html">Kontakt</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+    <script>
+        const contactForm = document.getElementById("contact-form");
+        const contactStatus = document.getElementById("contact-status");
+        const contactSubmit = document.getElementById("contact-submit");
+
+        contactForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            contactStatus.textContent =
+                "Vielen Dank! Deine Anfrage wurde erfolgreich simuliert. " +
+                "Es wurden keine Daten versendet oder gespeichert.";
+
+            contactForm.reset();
+        });
+
+        contactSubmit.disabled = false;
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrierung - TechSisters</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Zum Hauptinhalt springen
+    </a>
+
+    <header>
+        <nav>
+            <a href="index.html">TechSisters</a>
+            <a href="index.html">Startseite</a>
+            <a href="about.html">Über uns</a>
+            <a href="courses.html">IT Academy</a>
+            <a href="mentoring.html">Mentoring</a>
+            <a href="community.html">Community</a>
+            <a href="shop.html">Mitgliedschaft</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section class="registration">
+
+            <div class="registration-heading">
+                <h1>Werde Teil von TechSisters</h1>
+                <p>
+                    Starte deine IT-Karriere, entdecke neue
+                    Möglichkeiten und werde Teil unserer Community.
+                </p>
+            </div>
+
+            <form id="register-form" class="register-form">
+
+                <p class="form-hint">
+                    Mit * gekennzeichnete Felder sind Pflichtfelder.
+                </p>
+
+                <fieldset>
+                    <legend>Persönliche Daten</legend>
+
+                    <label for="firstname">Vorname *</label>
+                    <input type="text" id="firstname"
+                           name="firstname"
+                           autocomplete="given-name" required>
+
+                    <label for="lastname">Nachname *</label>
+                    <input type="text" id="lastname"
+                           name="lastname"
+                           autocomplete="family-name" required>
+
+                    <label for="email">E-Mail-Adresse *</label>
+                    <input type="email" id="email"
+                           name="email"
+                           autocomplete="email" required>
+
+                    <label for="birthday">
+                        Geburtsdatum (freiwillig)
+                    </label>
+
+                    <input type="date" id="birthday"
+                           name="birthday"
+                           autocomplete="bday">
+
+                    <label class="choice">
+                        <input type="checkbox"
+                               id="birthday-offers"
+                               name="birthday-offers">
+                        Ich möchte besondere Angebote zu
+                        meinem Geburtstag erhalten.
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Passwort</legend>
+
+                    <label for="password">Passwort *</label>
+
+                    <p id="password-hint" class="form-hint">
+                        Verwende mindestens 12 Zeichen.
+                    </p>
+
+                    <input type="password" id="password"
+                           name="password"
+                           minlength="12"
+                           autocomplete="new-password"
+                           aria-describedby="password-hint"
+                           required>
+
+                    <label for="confirm-password">
+                        Passwort bestätigen *
+                    </label>
+
+                    <input type="password"
+                           id="confirm-password"
+                           name="confirm-password"
+                           autocomplete="new-password"
+                           required>
+
+                </fieldset>
+
+                <fieldset class="interests">
+
+                    <legend>Was interessiert dich?</legend>
+
+                    <p>
+                        Wähle deine Interessen aus, damit wir
+                        dir passende IT-Kurse empfehlen können.
+                        Die Angabe ist freiwillig.
+                    </p>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests"
+                               value="web">
+                        Webentwicklung (HTML, CSS, JavaScript)
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests"
+                               value="python">
+                        Programmieren mit Python
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests"
+                               value="security">
+                        Cybersecurity
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests"
+                               value="ai">
+                        Künstliche Intelligenz (KI)
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests"
+                               value="database">
+                        Datenbanken und SQL
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests"
+                               value="apps">
+                        App-Entwicklung
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests"
+                               value="network">
+                        Netzwerktechnik
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests"
+                               value="career">
+                        IT-Karriere und Mentoring
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Wähle deine Mitgliedschaft *</legend>
+
+                    <label class="membership-option">
+                        <input type="radio" name="membership"
+                               value="basic" checked required>
+
+                        <span>
+                            <strong>Basic</strong><br>
+                            Kostenlos
+                        </span>
+                    </label>
+
+                    <label class="membership-option">
+                        <input type="radio" name="membership"
+                               value="premium" required>
+
+                        <span>
+                            <strong>Premium</strong><br>
+                            9,99 € pro Monat
+                        </span>
+                    </label>
+
+                    <p class="form-hint">
+                        Die Zahlungsabwicklung für Premium
+                        erfolgt in einem separaten Schritt.
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Rechtliche Informationen</legend>
+
+                    <p>
+                        Informationen zur Verarbeitung deiner
+                        personenbezogenen Daten findest du in
+                        unserer
+                        <a href="privacy.html">
+                            Datenschutzerklärung
+                        </a>.
+                    </p>
+
+                    <p>
+                        Bitte lies auch unsere
+                        <a href="license.html">
+                            Lizenzbedingungen
+                        </a>.
+                    </p>
+
+                    <label class="choice">
+                        <input type="checkbox"
+                               name="license" required>
+                        Ich akzeptiere die Lizenzbedingungen. *
+                    </label>
+
+                </fieldset>
+
+                <p class="form-hint">
+                    Dies ist ein Prototyp. Es werden keine
+                    echten Benutzerkonten erstellt und keine
+                    Zahlungen durchgeführt. Bitte verwende
+                    ausschließlich Testdaten.
+                </p>
+
+                <button type="submit" class="register-button">
+                    Registrierung testen
+                </button>
+
+                <p id="register-message" role="status"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TechSisters</p>
+        <a href="privacy.html">Datenschutz</a>
+        <a href="license.html">Lizenzbedingungen</a>
+        <a href="accessibility.html">Barrierefreiheit</a>
+        <a href="credits.html">Bildnachweise</a>
+        <a href="privacy.html">Datenschutzerklärung</a>
+        <a href="contact.html">Kontakt</a>
+<a href="impressum.html">Impressum</a>
+    </footer>
+
+    <script src="js/register.js"></script>
+
+</body>
+</html>
